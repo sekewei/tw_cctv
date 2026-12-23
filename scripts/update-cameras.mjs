@@ -4,7 +4,8 @@
 // - Curated scenic YouTube streams (data/scenic.json) re-checked via
 //   YouTube oEmbed; streams that stop resolving or stop allowing
 //   embedding are dropped for that day (they return if they recover,
-//   because data/scenic.json keeps the full curated list).
+//   because data/scenic.json keeps the full curated list, including
+//   each scenic camera's lat/lon/approx map coordinates).
 // Safety: if the Highway Bureau list looks broken (<500 rows) or every
 // oEmbed check fails at the network level, the old index.html is kept
 // and the script exits non-zero / keeps the full curated list.
@@ -75,11 +76,15 @@ function parseThbXml(xml) {
     const description = field("SurveillanceDescription");
     const county = Number.isFinite(lat) && Number.isFinite(lon) ? countyOf(lon, lat) : "新北市";
     const name = description ? cleanName(description, road, mile) : `${road} ${mile}`.trim();
-    // [name, countyIndex, streamUrl, road, snapshotUrl, id]
+    // [name, countyIndex, streamUrl, road, snapshotUrl, id, lat, lon]
     // id stays null so the page keeps using streamUrl as the id and
-    // existing browser favorites do not break.
+    // existing browser favorites do not break. lat/lon feed the OSM map.
+    const hasCoords = Number.isFinite(lat) && Number.isFinite(lon) &&
+      lat > 21.5 && lat < 26.6 && lon > 118 && lon < 122.2;
     rows.push([name, COUNTY_ORDER.indexOf(county), streamUrl, road || null,
-               field("VideoImageURL") || null, null]);
+               field("VideoImageURL") || null, null,
+               hasCoords ? Math.round(lat * 1e5) / 1e5 : null,
+               hasCoords ? Math.round(lon * 1e5) / 1e5 : null]);
   }
   return rows;
 }
