@@ -432,6 +432,7 @@ function startMjpeg(cam){
      MJPEG freezes outright. */
   var isFreeway = cam.streamUrl.indexOf(".freeway.gov.tw") !== -1;
   if (snapshot && isAppleWebKit()) { startSnapshot(cam, snapshot, isFreeway ? 1000 : 4000); return; }
+  if (isFreeway && snapshot) { startSnapshot(cam, snapshot, 1000); return; }
   if (isFreeway) { startFreewayStream(cam, snapshot); return; }
   var slot = document.getElementById("mjpegSlot");
   var img = document.createElement("img");
@@ -520,21 +521,32 @@ function startFreewayStream(cam, snapshot){
 }
 
 function startSnapshot(cam, snapshot, intervalMs){
+  /* Double-buffered single-JPEG polling. A browser <img> whose MJPEG
+     connection drops clears itself to black/broken; it does not keep the
+     last frame. So we keep our own last good frame on screen: the next
+     image is preloaded off-screen and only swapped in when ready, the
+     old frame is never removed first, and on error the last frame stays
+     with a small reconnecting note. */
   clearPlayerTimers();
   var box = document.getElementById("player");
   var badges = box.querySelector(".badges");
+  var existing = box.querySelector("img.frame");
   box.innerHTML = "";
   if (badges) box.appendChild(badges);
-  var connecting = document.createElement("div");
-  connecting.className = "connecting";
-  connecting.textContent = "連線中，正在接影像…";
-  box.appendChild(connecting);
+  var connecting = null;
+  if (!existing) {
+    connecting = document.createElement("div");
+    connecting.className = "connecting";
+    connecting.textContent = "連線中，正在接影像…";
+    box.appendChild(connecting);
+  }
   var note = document.createElement("span");
   note.className = "snap-note";
   note.textContent = "畫面自動更新中";
   box.appendChild(note);
 
-  var frame = null, failures = 0, everLoaded = false;
+  var frame = existing || null, failures = 0, everLoaded = !!existing;
+  if (frame) box.insertBefore(frame, note);
   function fetchFrame(){
     if (document.hidden) return;
     var url = snapshot + (snapshot.indexOf("?") === -1 ? "?" : "&") + "_=" + Date.now();
@@ -543,20 +555,21 @@ function startSnapshot(cam, snapshot, intervalMs){
       if (state.current !== cam) return;
       failures = 0; everLoaded = true;
       note.textContent = "畫面自動更新中";
-      if (!frame) {
-        frame = document.createElement("img");
-        frame.className = "frame";
-        frame.alt = cam.name + " 即時影像";
-        box.insertBefore(frame, connecting);
-        connecting.remove();
-      }
-      frame.src = url;
+      var next = document.createElement("img");
+      next.className = "frame";
+      next.alt = cam.name + " 即時影像";
+      next.src = url;
+      box.insertBefore(next, note);
+      if (connecting) { connecting.remove(); connecting = null; }
+      if (frame && frame !== next) frame.remove();
+      frame = next;
     };
     img.onerror = function(){
       if (state.current !== cam) return;
       failures += 1;
       if (everLoaded) {
-        if (failures >= 3) note.textContent = "連線中斷，顯示最後畫面";
+        /* Keep the last frame; never clear the player. */
+        note.textContent = "連線中斷，重新連線中（顯示最後畫面）";
       } else if (failures >= 4) {
         state.playerError = true;
         renderPlayer();
