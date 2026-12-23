@@ -142,6 +142,10 @@
     .col-main{display:block;min-width:0}
     .map-side{position:sticky;top:.75rem;margin-top:0}
     #map{height:calc(100vh - 7rem);min-height:26rem}
+    .layout.map-closed{grid-template-columns:minmax(0,1fr)}
+    .layout.map-closed .map-side{position:static;order:-1;margin-top:0}
+    .layout.map-closed .map-head{justify-content:flex-end}
+    .layout.map-closed .map-head h2{display:none}
   }
 </style>
 </head>
@@ -727,6 +731,7 @@ function highlightCurrentOnMap(){
 document.getElementById("mapToggle").addEventListener("click", function(){
   mapOpen = !mapOpen;
   document.getElementById("mapBox").hidden = !mapOpen;
+  document.querySelector(".layout").classList.toggle("map-closed", !mapOpen);
   this.textContent = mapOpen ? "地圖：開" : "地圖：關";
   this.setAttribute("aria-expanded", String(mapOpen));
   if (mapOpen && map) setTimeout(function(){ map.invalidateSize(); }, 50);
