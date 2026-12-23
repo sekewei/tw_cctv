@@ -151,7 +151,7 @@
 </head>
 <body>
 <main>
- <div class="layout">
+ <div class="layout map-closed">
   <div class="col-main">
   <div class="player-wrap" id="playerWrap">
     <div class="player" id="player"></div>
@@ -180,8 +180,8 @@
   </div>
   <aside class="map-side" aria-label="攝影機地圖">
     <div class="map-head"><h2>地圖</h2>
-      <button type="button" class="chip-btn" id="mapToggle" aria-expanded="true">地圖：開</button></div>
-    <div id="mapBox"><div id="map"></div>
+      <button type="button" class="chip-btn" id="mapToggle" aria-expanded="false">地圖：關</button></div>
+    <div id="mapBox" hidden><div id="map"></div>
     <p class="map-legend">● 風景　● 交通　點地圖上的點直接播放；縮小時自動群聚成數字。風景鏡頭位置為大概位置。</p></div>
   </aside>
  </div>
@@ -671,7 +671,7 @@ renderScope();
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 /* ---- OSM map ---- */
-var map = null, clusterGroup = null, currentRing = null, mapOpen = true;
+var map = null, clusterGroup = null, currentRing = null, mapOpen = false;
 function camIcon(cam){
   return L.divIcon({ className: "", iconSize: [14,14], iconAnchor: [7,7],
     html: '<div class="cam-dot ' + cam.category + '"></div>' });
