@@ -6,9 +6,15 @@
 //   embedding are dropped for that day (they return if they recover,
 //   because data/scenic.json keeps the full curated list, including
 //   each scenic camera's lat/lon/approx map coordinates).
+// - TDX (交通部運輸資料流通服務) CCTV: Freeway + Taipei City, via
+//   OAuth client credentials from TDX_CLIENT_ID / TDX_CLIENT_SECRET
+//   environment variables (GitHub Actions Secrets). Rows go to
+//   TDX_ROWS in index.html.
 // Safety: if the Highway Bureau list looks broken (<500 rows) or every
 // oEmbed check fails at the network level, the old index.html is kept
-// and the script exits non-zero / keeps the full curated list.
+// and the script exits non-zero / keeps the full curated list. If TDX
+// is unreachable or the keys are missing/wrong, the previous TDX_ROWS
+// already in index.html are kept as-is and the rest still updates.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -105,6 +111,93 @@ async function checkScenic() {
   return checked.filter((c) => allUnknown || c.alive).map((c) => c.cam);
 }
 
+
+// ---- TDX: Freeway + Taipei City CCTV ----
+const TDX_TOKEN_URL = process.env.TDX_TOKEN_URL ||
+  "https://tdx.transportdata.tw/auth/realms/TDXConnect/protocol/openid-connect/token";
+const TDX_API_BASE = process.env.TDX_API_BASE || "https://tdx.transportdata.tw/api/basic";
+
+function tdxRowsFromCctvs(cctvs, sourceLabel, idPrefix, fixedCounty) {
+  const rows = [];
+  for (const c of cctvs ?? []) {
+    const streamUrl = (c.VideoStreamURL ?? "").trim();
+    const snapshotUrl = (c.VideoImageURL ?? "").trim() || null;
+    if (!c.CCTVID || (!streamUrl.startsWith("https://") && !snapshotUrl)) continue;
+    const lat = Number(c.PositionLat), lon = Number(c.PositionLon);
+    const hasCoords = Number.isFinite(lat) && Number.isFinite(lon) &&
+      lat > 21.5 && lat < 26.6 && lon > 118 && lon < 122.2;
+    const county = fixedCounty ?? (hasCoords ? countyOf(lon, lat) : null);
+    if (!county) continue;
+    const road = (c.RoadName ?? "").trim() || null;
+    const mile = (c.LocationMile ?? "").trim();
+    const desc = (c.SurveillanceDescription ?? "").replace(/\s+/g, " ").trim();
+    const name = desc ? cleanName(desc, road, mile)
+      : [road, mile].filter(Boolean).join(" ") || c.CCTVID;
+    // [name, countyIndex, streamUrl, road, snapshotUrl, id, lat, lon, source]
+    rows.push([name, COUNTY_ORDER.indexOf(county),
+               streamUrl.startsWith("https://") ? streamUrl : snapshotUrl,
+               road, snapshotUrl, `${idPrefix}-${c.CCTVID}`,
+               hasCoords ? Math.round(lat * 1e5) / 1e5 : null,
+               hasCoords ? Math.round(lon * 1e5) / 1e5 : null,
+               sourceLabel]);
+  }
+  return rows;
+}
+
+async function fetchTdxRows(existingUrls) {
+  const clientId = process.env.TDX_CLIENT_ID;
+  const clientSecret = process.env.TDX_CLIENT_SECRET;
+  if (!clientId || !clientSecret) {
+    throw new Error("TDX_CLIENT_ID / TDX_CLIENT_SECRET 未設定");
+  }
+  const tokenRes = await fetch(TDX_TOKEN_URL, {
+    method: "POST",
+    headers: { "content-type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      grant_type: "client_credentials",
+      client_id: clientId,
+      client_secret: clientSecret,
+    }),
+  });
+  if (!tokenRes.ok) throw new Error(`TDX token 取得失敗（HTTP ${tokenRes.status}）`);
+  const { access_token: token } = await tokenRes.json();
+  if (!token) throw new Error("TDX token 回應沒有 access_token");
+  const getCctvs = async (path) => {
+    const res = await fetch(`${TDX_API_BASE}${path}?$format=JSON`, {
+      headers: { authorization: `Bearer ${token}` },
+    });
+    if (!res.ok) throw new Error(`TDX ${path} 下載失敗（HTTP ${res.status}）`);
+    const data = await res.json();
+    return data.CCTVs ?? [];
+  };
+  const [freeway, taipei] = await Promise.all([
+    getCctvs("/v2/Road/Traffic/CCTV/Freeway"),
+    getCctvs("/v2/Road/Traffic/CCTV/City/Taipei"),
+  ]);
+  const rows = [
+    ...tdxRowsFromCctvs(freeway, "交通部 TDX／高速公路局", "tdx-freeway", null),
+    ...tdxRowsFromCctvs(taipei, "交通部 TDX／臺北市政府", "tdx-taipei", "臺北市"),
+  ];
+  // Dedupe against the Highway Bureau list and within TDX itself.
+  const seen = new Set(existingUrls);
+  const deduped = rows.filter((r) => {
+    if (seen.has(r[2]) || seen.has(r[5])) return false;
+    seen.add(r[2]); seen.add(r[5]);
+    return true;
+  });
+  return {
+    rows: deduped,
+    freeway: deduped.filter((r) => r[5].startsWith("tdx-freeway-")).length,
+    taipei: deduped.filter((r) => r[5].startsWith("tdx-taipei-")).length,
+  };
+}
+
+function existingTdxRows(html) {
+  const m = html.match(/var TDX_ROWS = (\[.*?\]);/s);
+  if (!m) return [];
+  try { return JSON.parse(m[1]); } catch { return []; }
+}
+
 const res = await fetch(THB_URL);
 if (!res.ok) throw new Error(`公路局開放資料下載失敗（HTTP ${res.status}），保留舊清單`);
 const thbRows = parseThbXml(await res.text());
@@ -112,6 +205,23 @@ if (thbRows.length < 500) {
   throw new Error(`公路局清單只讀到 ${thbRows.length} 支，數量不對，保留舊清單`);
 }
 const curated = await checkScenic();
+
+const indexPath = join(root, "index.html");
+const oldHtml = readFileSync(indexPath, "utf8");
+let tdx = { rows: existingTdxRows(oldHtml), freeway: 0, taipei: 0 };
+tdx.freeway = tdx.rows.filter((r) => String(r[5]).startsWith("tdx-freeway-")).length;
+tdx.taipei = tdx.rows.filter((r) => String(r[5]).startsWith("tdx-taipei-")).length;
+try {
+  const fresh = await fetchTdxRows(thbRows.map((r) => r[2]));
+  if (fresh.rows.length < 50) {
+    console.log(`TDX 只讀到 ${fresh.rows.length} 支，數量不對，保留舊 TDX 清單 ${tdx.rows.length} 支`);
+  } else {
+    tdx = fresh;
+    console.log(`TDX 更新：國道 ${tdx.freeway} 支、臺北市 ${tdx.taipei} 支`);
+  }
+} catch (err) {
+  console.log(`TDX 更新失敗（${err.message}），保留舊 TDX 清單 ${tdx.rows.length} 支`);
+}
 const scenic = curated.filter((c) => c.category === "scenic").length;
 const trafficCurated = curated.length - scenic;
 
@@ -120,8 +230,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 const asOf = `${date} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
 
-const path = join(root, "index.html");
-let html = readFileSync(path, "utf8");
+const path = indexPath;
+let html = oldHtml;
 const replaceOnce = (re, replacement, label) => {
   if (!re.test(html)) throw new Error(`index.html 找不到 ${label}，停止更新`);
   html = html.replace(re, replacement);
@@ -130,8 +240,9 @@ replaceOnce(/var CATALOG_DATE = "[^"]*";/, `var CATALOG_DATE = "${date}";`, "CAT
 replaceOnce(/var CATALOG_AS_OF = "[^"]*";/, `var CATALOG_AS_OF = "${asOf}";`, "CATALOG_AS_OF");
 replaceOnce(/var CURATED = \[.*?\];/s, `var CURATED = ${JSON.stringify(curated)};`, "CURATED");
 replaceOnce(/var THB_ROWS = \[.*?\];/s, `var THB_ROWS = ${JSON.stringify(thbRows)};`, "THB_ROWS");
+replaceOnce(/var TDX_ROWS = \[.*?\];/s, `var TDX_ROWS = ${JSON.stringify(tdx.rows)};`, "TDX_ROWS");
 replaceOnce(/精選 YouTube 直播共 \d+ 支，其中風景 \d+ 支、交通 \d+ 支/,
   `精選 YouTube 直播共 ${curated.length} 支，其中風景 ${scenic} 支、交通 ${trafficCurated} 支`,
   "頁尾精選數量");
 writeFileSync(path, html);
-console.log(`更新完成 ${asOf}：公路局 ${thbRows.length} 支，精選 ${curated.length} 支（風景 ${scenic}、交通 ${trafficCurated}），共 ${thbRows.length + curated.length} 支`);
+console.log(`更新完成 ${asOf}：公路局 ${thbRows.length} 支，TDX ${tdx.rows.length} 支（國道 ${tdx.freeway}、臺北市 ${tdx.taipei}），精選 ${curated.length} 支（風景 ${scenic}、交通 ${trafficCurated}），共 ${thbRows.length + tdx.rows.length + curated.length} 支`);
