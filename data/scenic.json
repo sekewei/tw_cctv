@@ -6,7 +6,10 @@
   "place": "信義區・象山攝影平台",
   "sourceOrg": "臺北市政府觀光傳播局",
   "youtubeId": "z_fY1pj1VBw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.02689,
+  "lon": 121.57444,
+  "approx": false
  },
  {
   "id": "yt-34h_Cy_n0Ok",
@@ -15,7 +18,10 @@
   "place": "士林區・劍潭山",
   "sourceOrg": "臺北市政府觀光傳播局",
   "youtubeId": "34h_Cy_n0Ok",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.08427,
+  "lon": 121.52931,
+  "approx": false
  },
  {
   "id": "yt-xwAWSh35uuw",
@@ -24,7 +30,10 @@
   "place": "淡水區・漁人碼頭情人橋",
   "sourceOrg": "新北市政府觀光旅遊局",
   "youtubeId": "xwAWSh35uuw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.18201,
+  "lon": 121.41855,
+  "approx": false
  },
  {
   "id": "yt-XSD5ptYisw8",
@@ -33,7 +42,10 @@
   "place": "瑞芳區・九份開成殿",
   "sourceOrg": "新北市政府觀光旅遊局",
   "youtubeId": "XSD5ptYisw8",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.11166,
+  "lon": 121.84507,
+  "approx": false
  },
  {
   "id": "yt-UUVq4gSu8SE",
@@ -42,7 +54,10 @@
   "place": "仁愛區・基隆港海洋廣場",
   "sourceOrg": "基隆市政府",
   "youtubeId": "UUVq4gSu8SE",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.15047,
+  "lon": 121.7751,
+  "approx": false
  },
  {
   "id": "yt-tD_a03trUvE",
@@ -51,7 +66,10 @@
   "place": "新屋區・永安漁港",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "tD_a03trUvE",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.98913,
+  "lon": 121.01257,
+  "approx": false
  },
  {
   "id": "yt-L9y1pwGktQg",
@@ -60,7 +78,10 @@
   "place": "峨眉鄉・峨眉湖",
   "sourceOrg": "參山國家風景區管理處",
   "youtubeId": "L9y1pwGktQg",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.68715,
+  "lon": 120.99424,
+  "approx": false
  },
  {
   "id": "yt-fjhg3gAnMFg",
@@ -69,7 +90,10 @@
   "place": "清水區・高美濕地木棧道",
   "sourceOrg": "臺中市政府觀光旅遊局",
   "youtubeId": "fjhg3gAnMFg",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.31187,
+  "lon": 120.55118,
+  "approx": false
  },
  {
   "id": "yt-lhXXhDyjFtI",
@@ -78,7 +102,10 @@
   "place": "南屯區・大肚山望高寮",
   "sourceOrg": "臺中市政府觀光旅遊局",
   "youtubeId": "lhXXhDyjFtI",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.1441,
+  "lon": 120.57897,
+  "approx": false
  },
  {
   "id": "yt-OVmdklwOdXw",
@@ -87,7 +114,10 @@
   "place": "魚池鄉・日月潭水蛙頭步道（影像服務 09:00–17:00，太陽能供電）",
   "sourceOrg": "日月潭國家風景區管理處（YouTube 頻道「九蛙伊達邵」）",
   "youtubeId": "OVmdklwOdXw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.849,
+  "lon": 120.927,
+  "approx": true
  },
  {
   "id": "yt-8cq-t5yKjvs",
@@ -96,7 +126,10 @@
   "place": "阿里山鄉・阿里山國家森林遊樂區",
   "sourceOrg": "林業及自然保育署",
   "youtubeId": "8cq-t5yKjvs",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.53245,
+  "lon": 120.80505,
+  "approx": false
  },
  {
   "id": "yt-V89we9N3ZuU",
@@ -105,7 +138,10 @@
   "place": "安平區・觀夕平台",
   "sourceOrg": "國家海洋研究院",
   "youtubeId": "V89we9N3ZuU",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.98975,
+  "lon": 120.14713,
+  "approx": false
  },
  {
   "id": "yt-yQpz1IeRVgw",
@@ -114,7 +150,10 @@
   "place": "恆春鎮・後壁湖",
   "sourceOrg": "墾丁國家公園管理處",
   "youtubeId": "yQpz1IeRVgw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.04333,
+  "lon": 120.71722,
+  "approx": false
  },
  {
   "id": "yt-7WOJMh_eSfY",
@@ -123,7 +162,10 @@
   "place": "恆春鎮・船帆石沙灘",
   "sourceOrg": "墾丁國家公園管理處",
   "youtubeId": "7WOJMh_eSfY",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 21.93529,
+  "lon": 120.82082,
+  "approx": false
  },
  {
   "id": "yt-enD2lFVDNiU",
@@ -132,7 +174,10 @@
   "place": "大同鄉・太平山國家森林遊樂區",
   "sourceOrg": "林業及自然保育署",
   "youtubeId": "enD2lFVDNiU",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.49751,
+  "lon": 121.53528,
+  "approx": false
  },
  {
   "id": "yt-YcazXhwRf4g",
@@ -141,7 +186,10 @@
   "place": "大同鄉・太平山國家森林遊樂區",
   "sourceOrg": "林業及自然保育署",
   "youtubeId": "YcazXhwRf4g",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.49751,
+  "lon": 121.53528,
+  "approx": false
  },
  {
   "id": "yt-K3VZNxKt01o",
@@ -150,7 +198,10 @@
   "place": "秀林鄉・太魯閣國家公園",
   "sourceOrg": "太魯閣國家公園管理處",
   "youtubeId": "K3VZNxKt01o",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.15816,
+  "lon": 121.62337,
+  "approx": false
  },
  {
   "id": "yt-MN73B7YmbTk",
@@ -159,7 +210,10 @@
   "place": "秀林鄉・布洛灣",
   "sourceOrg": "太魯閣國家公園管理處",
   "youtubeId": "MN73B7YmbTk",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.17087,
+  "lon": 121.57301,
+  "approx": false
  },
  {
   "id": "yt-X_fchztvqI0",
@@ -168,7 +222,10 @@
   "place": "成功鎮・三仙台風景區",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "X_fchztvqI0",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.12528,
+  "lon": 121.41776,
+  "approx": false
  },
  {
   "id": "yt-ZcO5dbciNU4",
@@ -177,7 +234,10 @@
   "place": "湖西鄉・北寮奎壁山",
   "sourceOrg": "澎湖國家風景區管理處",
   "youtubeId": "ZcO5dbciNU4",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.59767,
+  "lon": 119.67197,
+  "approx": false
  },
  {
   "id": "yt-tJSJMfxfivY",
@@ -186,7 +246,10 @@
   "place": "馬公市・觀音亭海灣",
   "sourceOrg": "中央研究院人社中心 GIS 中心",
   "youtubeId": "tJSJMfxfivY",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.566,
+  "lon": 119.561,
+  "approx": true
  },
  {
   "id": "yt--srNHTE-Nf0",
@@ -195,7 +258,10 @@
   "place": "金湖鎮・134高地",
   "sourceOrg": "金門縣政府觀光處",
   "youtubeId": "-srNHTE-Nf0",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.43,
+  "lon": 118.42,
+  "approx": true
  },
  {
   "id": "yt-M4EJtf_iP8s",
@@ -204,7 +270,10 @@
   "place": "烈嶼鄉・麒麟山",
   "sourceOrg": "金門縣政府觀光處",
   "youtubeId": "M4EJtf_iP8s",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.43945,
+  "lon": 118.25409,
+  "approx": false
  },
  {
   "id": "yt-d-uG7fiabCE",
@@ -213,7 +282,10 @@
   "place": "東引鄉・中柱港碼頭",
   "sourceOrg": "連江縣港務處",
   "youtubeId": "d-uG7fiabCE",
-  "category": "traffic"
+  "category": "traffic",
+  "lat": 26.36497,
+  "lon": 120.48272,
+  "approx": false
  },
  {
   "id": "yt-pLg5ciR_EME",
@@ -222,7 +294,10 @@
   "place": "莒光鄉・東莒猛澳港碼頭",
   "sourceOrg": "連江縣港務處",
   "youtubeId": "pLg5ciR_EME",
-  "category": "traffic"
+  "category": "traffic",
+  "lat": 25.9583,
+  "lon": 119.96412,
+  "approx": false
  },
  {
   "id": "yt-HwUzhqm259g",
@@ -231,7 +306,10 @@
   "place": "南竿鄉・南竿機場",
   "sourceOrg": "馬祖航空站",
   "youtubeId": "HwUzhqm259g",
-  "category": "traffic"
+  "category": "traffic",
+  "lat": 26.16028,
+  "lon": 119.9586,
+  "approx": false
  },
  {
   "id": "yt-2SiZ6VUKbZI",
@@ -240,7 +318,10 @@
   "place": "中正區・和平島公園",
   "sourceOrg": "北海岸及觀音山國家風景區管理處",
   "youtubeId": "2SiZ6VUKbZI",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.1603,
+  "lon": 121.7695,
+  "approx": false
  },
  {
   "id": "yt-fP4ecxfsJos",
@@ -249,7 +330,10 @@
   "place": "中山區・大佳河濱公園",
   "sourceOrg": "臺北市政府觀光傳播局",
   "youtubeId": "fP4ecxfsJos",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.07473,
+  "lon": 121.539,
+  "approx": false
  },
  {
   "id": "yt-uvwfYzwY8tg",
@@ -258,7 +342,10 @@
   "place": "內湖區・碧山巖開漳聖王廟",
   "sourceOrg": "臺北市政府觀光傳播局",
   "youtubeId": "uvwfYzwY8tg",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.09707,
+  "lon": 121.5876,
+  "approx": false
  },
  {
   "id": "yt-Ndo_8RuefH4",
@@ -267,7 +354,10 @@
   "place": "大同區・大稻埕碼頭",
   "sourceOrg": "臺北市政府觀光傳播局",
   "youtubeId": "Ndo_8RuefH4",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.05696,
+  "lon": 121.51106,
+  "approx": false
  },
  {
   "id": "yt-CJ8FA10bg3E",
@@ -276,7 +366,10 @@
   "place": "金山區・中角灣",
   "sourceOrg": "北海岸及觀音山國家風景區管理處",
   "youtubeId": "CJ8FA10bg3E",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.24081,
+  "lon": 121.63338,
+  "approx": false
  },
  {
   "id": "yt-zyeJK8ha4JY",
@@ -285,7 +378,10 @@
   "place": "貢寮區・龍洞灣",
   "sourceOrg": "東北角及宜蘭海岸國家風景區管理處",
   "youtubeId": "zyeJK8ha4JY",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.11804,
+  "lon": 121.92055,
+  "approx": false
  },
  {
   "id": "yt-xxMRjVwCQ3o",
@@ -294,7 +390,10 @@
   "place": "中和區・烘爐地南山福德宮",
   "sourceOrg": "新北市政府觀光旅遊局",
   "youtubeId": "xxMRjVwCQ3o",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.97184,
+  "lon": 121.49756,
+  "approx": false
  },
  {
   "id": "yt-Wefj3zbl-tI",
@@ -303,7 +402,10 @@
   "place": "石門區・老梅綠石槽",
   "sourceOrg": "北海岸及觀音山國家風景區管理處",
   "youtubeId": "Wefj3zbl-tI",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.2893,
+  "lon": 121.54636,
+  "approx": false
  },
  {
   "id": "yt-gNWeZsaqD98",
@@ -312,7 +414,10 @@
   "place": "五股區・觀音山硬漢嶺",
   "sourceOrg": "北海岸及觀音山國家風景區管理處",
   "youtubeId": "gNWeZsaqD98",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.13204,
+  "lon": 121.4245,
+  "approx": false
  },
  {
   "id": "yt-ZjuY4qKaj40",
@@ -321,7 +426,10 @@
   "place": "萬里區・野柳地質公園",
   "sourceOrg": "北海岸及觀音山國家風景區管理處",
   "youtubeId": "ZjuY4qKaj40",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.21135,
+  "lon": 121.69638,
+  "approx": false
  },
  {
   "id": "yt-FbB8WDUXXqU",
@@ -330,7 +438,10 @@
   "place": "石門區・白沙灣",
   "sourceOrg": "北海岸及觀音山國家風景區管理處",
   "youtubeId": "FbB8WDUXXqU",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.2848,
+  "lon": 121.51477,
+  "approx": false
  },
  {
   "id": "yt-pGZ9b29W9eg",
@@ -339,7 +450,10 @@
   "place": "壯圍鄉・永鎮濱海驛站",
   "sourceOrg": "東北角及宜蘭海岸國家風景區管理處",
   "youtubeId": "pGZ9b29W9eg",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.735,
+  "lon": 121.822,
+  "approx": true
  },
  {
   "id": "yt-hGFmq4yJfXM",
@@ -348,7 +462,10 @@
   "place": "頭城鎮・舊草嶺自行車隧道南口",
   "sourceOrg": "東北角及宜蘭海岸國家風景區管理處",
   "youtubeId": "hGFmq4yJfXM",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.988,
+  "lon": 121.978,
+  "approx": true
  },
  {
   "id": "yt-YkIUZjVlhv4",
@@ -357,7 +474,10 @@
   "place": "復興區・拉拉山",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "YkIUZjVlhv4",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.7084,
+  "lon": 121.44165,
+  "approx": false
  },
  {
   "id": "yt-5YDXZ1aiR5Y",
@@ -366,7 +486,10 @@
   "place": "復興區・巴陵三龜戲水",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "5YDXZ1aiR5Y",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.679,
+  "lon": 121.39,
+  "approx": true
  },
  {
   "id": "yt-neaiCec1kec",
@@ -375,7 +498,10 @@
   "place": "復興區・小烏來天空步道",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "neaiCec1kec",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.79069,
+  "lon": 121.37515,
+  "approx": false
  },
  {
   "id": "yt-XUWjAsajKXg",
@@ -384,7 +510,10 @@
   "place": "大溪區・大溪老街",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "XUWjAsajKXg",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.88399,
+  "lon": 121.28933,
+  "approx": false
  },
  {
   "id": "yt-GUCaVR88ZFU",
@@ -393,7 +522,10 @@
   "place": "大溪區・石門水庫",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "GUCaVR88ZFU",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.81125,
+  "lon": 121.30147,
+  "approx": false
  },
  {
   "id": "yt-pSQ0e-ZTZ5g",
@@ -402,7 +534,10 @@
   "place": "大溪區・慈湖",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "pSQ0e-ZTZ5g",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.84178,
+  "lon": 121.2995,
+  "approx": false
  },
  {
   "id": "yt-tu_gsIkNt-w",
@@ -411,7 +546,10 @@
   "place": "桃園區・虎頭山環保公園",
   "sourceOrg": "桃園市政府觀光旅遊局",
   "youtubeId": "tu_gsIkNt-w",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 25.01194,
+  "lon": 121.32833,
+  "approx": false
  },
  {
   "id": "yt-iVeGn1b_pZ4",
@@ -420,7 +558,10 @@
   "place": "東區・青草湖",
   "sourceOrg": "新竹市政府",
   "youtubeId": "iVeGn1b_pZ4",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.77468,
+  "lon": 120.97082,
+  "approx": false
  },
  {
   "id": "yt-vtzG8rysMIc",
@@ -429,7 +570,10 @@
   "place": "通霄鎮・落日大道觀景台",
   "sourceOrg": "苗栗縣政府文化觀光局",
   "youtubeId": "vtzG8rysMIc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.49,
+  "lon": 120.68,
+  "approx": true
  },
  {
   "id": "yt-jIN45IVws3E",
@@ -438,7 +582,10 @@
   "place": "大安區・大安港媽祖文化園區",
   "sourceOrg": "臺中市政府觀光旅遊局",
   "youtubeId": "jIN45IVws3E",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.38176,
+  "lon": 120.58608,
+  "approx": false
  },
  {
   "id": "yt-ZayKvJKDPWc",
@@ -447,7 +594,10 @@
   "place": "和平區・德基水庫",
   "sourceOrg": "參山國家風景區管理處",
   "youtubeId": "ZayKvJKDPWc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.25511,
+  "lon": 121.16784,
+  "approx": false
  },
  {
   "id": "yt-uobXpr7713c",
@@ -456,7 +606,10 @@
   "place": "和平區・梨山櫻緣丘",
   "sourceOrg": "參山國家風景區管理處",
   "youtubeId": "uobXpr7713c",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.25553,
+  "lon": 121.2574,
+  "approx": false
  },
  {
   "id": "yt-sYq0NMfJnoE",
@@ -465,7 +618,10 @@
   "place": "和平區・梨山攬勝樓",
   "sourceOrg": "參山國家風景區管理處",
   "youtubeId": "sYq0NMfJnoE",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.25659,
+  "lon": 121.24517,
+  "approx": false
  },
  {
   "id": "yt-bsmxwRLdB3k",
@@ -474,7 +630,10 @@
   "place": "芳苑鄉・王功漁港",
   "sourceOrg": "彰化縣政府",
   "youtubeId": "bsmxwRLdB3k",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.96904,
+  "lon": 120.32455,
+  "approx": false
  },
  {
   "id": "yt-jtE_ggQXVP8",
@@ -483,7 +642,10 @@
   "place": "彰化市・八卦山大佛",
   "sourceOrg": "彰化縣政府",
   "youtubeId": "jtE_ggQXVP8",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.07858,
+  "lon": 120.54887,
+  "approx": false
  },
  {
   "id": "yt-xwBG32yOwtQ",
@@ -492,7 +654,10 @@
   "place": "伸港鄉・彰化縣自然生態教育中心（白色海豚屋）",
   "sourceOrg": "彰化縣政府",
   "youtubeId": "xwBG32yOwtQ",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.181,
+  "lon": 120.463,
+  "approx": true
  },
  {
   "id": "yt-RaTbGYKMUtk",
@@ -501,7 +666,10 @@
   "place": "彰化市・八卦山眺望彰化平原",
   "sourceOrg": "參山國家風景區管理處",
   "youtubeId": "RaTbGYKMUtk",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.8861,
+  "lon": 120.46708,
+  "approx": false
  },
  {
   "id": "yt-vTDmOvNLm1w",
@@ -510,7 +678,10 @@
   "place": "花壇鄉・虎山巖",
   "sourceOrg": "參山國家風景區管理處",
   "youtubeId": "vTDmOvNLm1w",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.04309,
+  "lon": 120.55965,
+  "approx": false
  },
  {
   "id": "yt-DDFzfXXl1as",
@@ -519,7 +690,10 @@
   "place": "魚池鄉・金龍山",
   "sourceOrg": "日月潭國家風景區管理處",
   "youtubeId": "DDFzfXXl1as",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.90263,
+  "lon": 120.91144,
+  "approx": false
  },
  {
   "id": "yt-cVxpg5d_D58",
@@ -528,7 +702,10 @@
   "place": "魚池鄉・日月潭慈恩塔",
   "sourceOrg": "日月潭國家風景區管理處",
   "youtubeId": "cVxpg5d_D58",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.84197,
+  "lon": 120.9208,
+  "approx": false
  },
  {
   "id": "yt-IS9KKN8i_Pg",
@@ -537,7 +714,10 @@
   "place": "魚池鄉・日月潭文武廟",
   "sourceOrg": "日月潭國家風景區管理處",
   "youtubeId": "IS9KKN8i_Pg",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.86996,
+  "lon": 120.92766,
+  "approx": false
  },
  {
   "id": "yt-Geo48day-7s",
@@ -546,7 +726,10 @@
   "place": "北港鎮・北港朝天宮",
   "sourceOrg": "雲林縣政府",
   "youtubeId": "Geo48day-7s",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.5681,
+  "lon": 120.30468,
+  "approx": false
  },
  {
   "id": "yt-EH4V8IwFIp4",
@@ -555,7 +738,10 @@
   "place": "大埔鄉・曾文水庫",
   "sourceOrg": "西拉雅國家風景區管理處",
   "youtubeId": "EH4V8IwFIp4",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.27675,
+  "lon": 120.56518,
+  "approx": false
  },
  {
   "id": "yt-KiCMukzpICU",
@@ -564,7 +750,10 @@
   "place": "布袋鎮・布袋濕地生態園區",
   "sourceOrg": "雲嘉南濱海國家風景區管理處",
   "youtubeId": "KiCMukzpICU",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.36227,
+  "lon": 120.17803,
+  "approx": false
  },
  {
   "id": "yt-B6eki-0-w0g",
@@ -573,7 +762,10 @@
   "place": "竹崎鄉・奮起湖",
   "sourceOrg": "阿里山國家風景區管理處",
   "youtubeId": "B6eki-0-w0g",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.50534,
+  "lon": 120.69492,
+  "approx": false
  },
  {
   "id": "yt-hMYs60qtkK8",
@@ -582,7 +774,10 @@
   "place": "番路鄉・牛埔仔愛情大草原",
   "sourceOrg": "阿里山國家風景區管理處",
   "youtubeId": "hMYs60qtkK8",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.45,
+  "lon": 120.58,
+  "approx": true
  },
  {
   "id": "yt-j2L_559nCjc",
@@ -591,7 +786,10 @@
   "place": "番路鄉・二延平步道",
   "sourceOrg": "阿里山國家風景區管理處",
   "youtubeId": "j2L_559nCjc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.42104,
+  "lon": 120.65,
+  "approx": false
  },
  {
   "id": "yt-dY2cRNr5Buw",
@@ -600,7 +798,10 @@
   "place": "梅山鄉・太平雲梯",
   "sourceOrg": "阿里山國家風景區管理處",
   "youtubeId": "dY2cRNr5Buw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.55914,
+  "lon": 120.59784,
+  "approx": false
  },
  {
   "id": "yt-xbojeDKjcaM",
@@ -609,7 +810,10 @@
   "place": "左鎮區・二寮觀日平臺",
   "sourceOrg": "西拉雅國家風景區管理處",
   "youtubeId": "xbojeDKjcaM",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.018,
+  "lon": 120.407,
+  "approx": true
  },
  {
   "id": "yt-EDRKQ5ddlr0",
@@ -618,7 +822,10 @@
   "place": "北門區・北門潟湖",
   "sourceOrg": "雲嘉南濱海國家風景區管理處",
   "youtubeId": "EDRKQ5ddlr0",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.14253,
+  "lon": 120.41864,
+  "approx": false
  },
  {
   "id": "yt-zkX6X9p-6iA",
@@ -627,7 +834,10 @@
   "place": "白河區・火山碧雲寺",
   "sourceOrg": "西拉雅國家風景區管理處",
   "youtubeId": "zkX6X9p-6iA",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.32532,
+  "lon": 120.48102,
+  "approx": false
  },
  {
   "id": "yt-Hr6OdfOmboI",
@@ -636,7 +846,10 @@
   "place": "北門區・井仔腳瓦盤鹽田",
   "sourceOrg": "雲嘉南濱海國家風景區管理處",
   "youtubeId": "Hr6OdfOmboI",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.25931,
+  "lon": 120.10826,
+  "approx": false
  },
  {
   "id": "yt-TQTC-FrO8YM",
@@ -645,7 +858,10 @@
   "place": "六龜區・新威森林公園",
   "sourceOrg": "茂林國家風景區管理處",
   "youtubeId": "TQTC-FrO8YM",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.8857,
+  "lon": 120.61863,
+  "approx": false
  },
  {
   "id": "yt-a-Cc_VpHqdY",
@@ -654,7 +870,10 @@
   "place": "六龜區・彩虹山大佛",
   "sourceOrg": "茂林國家風景區管理處",
   "youtubeId": "a-Cc_VpHqdY",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.0,
+  "lon": 120.64,
+  "approx": true
  },
  {
   "id": "yt-ka7FV0sCvxQ",
@@ -663,7 +882,10 @@
   "place": "旗津區・旗津海水浴場",
   "sourceOrg": "高雄市政府觀光局",
   "youtubeId": "ka7FV0sCvxQ",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.60712,
+  "lon": 120.26908,
+  "approx": false
  },
  {
   "id": "yt-BnPoNatG-HE",
@@ -672,7 +894,10 @@
   "place": "左營區・蓮池潭",
   "sourceOrg": "高雄市政府觀光局",
   "youtubeId": "BnPoNatG-HE",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.68384,
+  "lon": 120.29645,
+  "approx": false
  },
  {
   "id": "yt-C03Itx8iSC0",
@@ -681,7 +906,10 @@
   "place": "鼓山區・壽山情人觀景台",
   "sourceOrg": "高雄市政府觀光局",
   "youtubeId": "C03Itx8iSC0",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.62549,
+  "lon": 120.27397,
+  "approx": false
  },
  {
   "id": "yt-WU2FYedF2k0",
@@ -690,7 +918,10 @@
   "place": "三地門鄉・賽嘉無動力運動公園",
   "sourceOrg": "茂林國家風景區管理處",
   "youtubeId": "WU2FYedF2k0",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.72,
+  "lon": 120.65,
+  "approx": true
  },
  {
   "id": "yt-iW2P7TM9SaY",
@@ -699,7 +930,10 @@
   "place": "三地門鄉・眺望屏東平原",
   "sourceOrg": "茂林國家風景區管理處",
   "youtubeId": "iW2P7TM9SaY",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.71,
+  "lon": 120.65,
+  "approx": true
  },
  {
   "id": "yt-mXnigLvIL0Q",
@@ -708,7 +942,10 @@
   "place": "豐濱鄉・石梯坪",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "mXnigLvIL0Q",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.48266,
+  "lon": 121.50956,
+  "approx": false
  },
  {
   "id": "yt-JkoXcXI04Qk",
@@ -717,7 +954,10 @@
   "place": "豐濱鄉・大石鼻山",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "JkoXcXI04Qk",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.69801,
+  "lon": 121.55199,
+  "approx": false
  },
  {
   "id": "yt-JnD8Rk3o0BM",
@@ -726,7 +966,10 @@
   "place": "豐濱鄉・長虹橋",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "JnD8Rk3o0BM",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.46849,
+  "lon": 121.48689,
+  "approx": false
  },
  {
   "id": "yt-5GTFLN9gZrc",
@@ -735,7 +978,10 @@
   "place": "玉里鎮・赤科山",
   "sourceOrg": "花東縱谷國家風景區管理處",
   "youtubeId": "5GTFLN9gZrc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.38823,
+  "lon": 121.38778,
+  "approx": false
  },
  {
   "id": "yt-DliL9uMtPrI",
@@ -744,7 +990,10 @@
   "place": "富里鄉・六十石山",
   "sourceOrg": "花東縱谷國家風景區管理處",
   "youtubeId": "DliL9uMtPrI",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.21911,
+  "lon": 121.31757,
+  "approx": false
  },
  {
   "id": "yt-aaKOV4qkDHw",
@@ -753,7 +1002,10 @@
   "place": "壽豐鄉・鯉魚潭",
   "sourceOrg": "花東縱谷國家風景區管理處",
   "youtubeId": "aaKOV4qkDHw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.92977,
+  "lon": 121.51037,
+  "approx": false
  },
  {
   "id": "yt-fv1yFousBvc",
@@ -762,7 +1014,10 @@
   "place": "綠島鄉・帆船鼻大草原",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "fv1yFousBvc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.63616,
+  "lon": 121.50448,
+  "approx": false
  },
  {
   "id": "yt-ZdqHgQwvZOw",
@@ -771,7 +1026,10 @@
   "place": "東河鄉・金樽遊憩區",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "ZdqHgQwvZOw",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.9456,
+  "lon": 121.28005,
+  "approx": false
  },
  {
   "id": "yt-AKl3F6cAY2Q",
@@ -780,7 +1038,10 @@
   "place": "臺東市・加路蘭遊憩區",
   "sourceOrg": "東部海岸國家風景區管理處",
   "youtubeId": "AKl3F6cAY2Q",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.80725,
+  "lon": 121.197,
+  "approx": false
  },
  {
   "id": "yt-rvc1klNIgQc",
@@ -789,7 +1050,10 @@
   "place": "鹿野鄉・鹿野高台",
   "sourceOrg": "花東縱谷國家風景區管理處",
   "youtubeId": "rvc1klNIgQc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.91286,
+  "lon": 121.11945,
+  "approx": false
  },
  {
   "id": "yt-TY4qQElcUrA",
@@ -798,7 +1062,10 @@
   "place": "太麻里鄉・華源曙光觀景台",
   "sourceOrg": "臺東縣政府",
   "youtubeId": "TY4qQElcUrA",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.65,
+  "lon": 121.0,
+  "approx": true
  },
  {
   "id": "yt-VqS_Y8ZCj6M",
@@ -807,7 +1074,10 @@
   "place": "卑南鄉・杉原灣",
   "sourceOrg": "臺東縣政府",
   "youtubeId": "VqS_Y8ZCj6M",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.82834,
+  "lon": 121.18758,
+  "approx": false
  },
  {
   "id": "yt-6kUEK3LVrro",
@@ -816,7 +1086,10 @@
   "place": "池上鄉・天堂路",
   "sourceOrg": "臺東縣政府",
   "youtubeId": "6kUEK3LVrro",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.09995,
+  "lon": 121.20725,
+  "approx": false
  },
  {
   "id": "yt-UCG1aXVO8H8",
@@ -825,7 +1098,10 @@
   "place": "太麻里鄉・多良車站",
   "sourceOrg": "臺東縣政府",
   "youtubeId": "UCG1aXVO8H8",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 22.50754,
+  "lon": 120.9589,
+  "approx": false
  },
  {
   "id": "yt--bv8pG-vk1Y",
@@ -834,7 +1110,10 @@
   "place": "湖西鄉・菓葉觀日樓",
   "sourceOrg": "澎湖國家風景區管理處",
   "youtubeId": "-bv8pG-vk1Y",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.57898,
+  "lon": 119.68103,
+  "approx": false
  },
  {
   "id": "yt-nrUk484kIxc",
@@ -843,7 +1122,10 @@
   "place": "湖西鄉・隘門沙灘",
   "sourceOrg": "澎湖國家風景區管理處",
   "youtubeId": "nrUk484kIxc",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.55685,
+  "lon": 119.64025,
+  "approx": false
  },
  {
   "id": "yt-T9QS6Y4i-9k",
@@ -852,7 +1134,10 @@
   "place": "西嶼鄉・內垵遊憩區",
   "sourceOrg": "澎湖國家風景區管理處",
   "youtubeId": "T9QS6Y4i-9k",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.56996,
+  "lon": 119.49555,
+  "approx": false
  },
  {
   "id": "yt-YNCc2Xb3Ahk",
@@ -861,7 +1146,10 @@
   "place": "湖西鄉・奎壁山摩西分海",
   "sourceOrg": "澎湖國家風景區管理處",
   "youtubeId": "YNCc2Xb3Ahk",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 23.59806,
+  "lon": 119.67322,
+  "approx": false
  },
  {
   "id": "yt-uh_yNAE01w8",
@@ -870,7 +1158,10 @@
   "place": "金城鎮・建功嶼",
   "sourceOrg": "金門縣政府觀光處",
   "youtubeId": "uh_yNAE01w8",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 24.42736,
+  "lon": 118.29998,
+  "approx": false
  },
  {
   "id": "yt-0JpPVzxCxJM",
@@ -879,6 +1170,9 @@
   "place": "南竿鄉・鐵堡",
   "sourceOrg": "馬祖國家風景區管理處",
   "youtubeId": "0JpPVzxCxJM",
-  "category": "scenic"
+  "category": "scenic",
+  "lat": 26.14187,
+  "lon": 119.92092,
+  "approx": false
  }
 ]
