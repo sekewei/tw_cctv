@@ -427,14 +427,11 @@ function youtubeHtml(cam){
    directly, with snapshot polling as fallback. */
 function startMjpeg(cam){
   var snapshot = snapshotBase(cam);
-  /* Freeway MJPEG plays continuously, but the Freeway Bureau server stalls
-     or drops the multipart connection after a while with no error event,
-     leaving a black frame. Reconnect every 30s by reloading the stream
-     image (new element, swapped in on first frame so there is no black
-     flash); if a reconnect errors, fall back to 4s snapshot polling.
-     Apple WebKit keeps snapshot polling, where MJPEG freezes outright. */
+  /* Freeway MJPEG stalls/goes black after a few seconds (see
+     startFreewayStream). Apple WebKit gets 1s snapshot polling, where
+     MJPEG freezes outright. */
   var isFreeway = cam.streamUrl.indexOf(".freeway.gov.tw") !== -1;
-  if (snapshot && isAppleWebKit()) { startSnapshot(cam, snapshot); return; }
+  if (snapshot && isAppleWebKit()) { startSnapshot(cam, snapshot, isFreeway ? 1000 : 4000); return; }
   if (isFreeway) { startFreewayStream(cam, snapshot); return; }
   var slot = document.getElementById("mjpegSlot");
   var img = document.createElement("img");
@@ -460,28 +457,47 @@ function startMjpeg(cam){
 }
 
 function startFreewayStream(cam, snapshot){
+  /* Freeway Bureau MJPEG stalls/goes black after only a few seconds with
+     no error event (Wei measured ~4s, 2026-12-23), so a 30s reconnect is
+     far too late. Reconnect in the background every 2.5s, before the
+     stall, and swap the new stream in only when its first frame loads,
+     so playback stays continuous with no black flash. If a reconnect
+     errors, fall back to 1s single-JPEG polling (preloaded, no flash).
+     No public HLS endpoint exists for these cameras; the single-JPEG
+     twins are /abs2mjpg/jpg and /live-view/jpg/image.cgi. */
   var slot = document.getElementById("mjpegSlot");
-  var current = null;
+  var current = null, pending = null;
   function connect(first){
-    if (state.current !== cam || state.playerError) return;
+    if (state.current !== cam || state.playerError || pending) return;
     var img = document.createElement("img");
     img.className = "frame";
     img.alt = cam.name + " 即時影像";
+    pending = img;
     var settled = false;
-    img.addEventListener("load", function(){
+    var guard = setTimeout(function(){
       if (settled) return; settled = true;
+      if (pending === img) pending = null;
+      img.remove();
+    }, 4000);
+    img.addEventListener("load", function(){
+      if (settled) return; settled = true; clearTimeout(guard);
+      if (pending === img) pending = null;
       if (state.current !== cam) { img.remove(); return; }
       var c = document.getElementById("connecting");
       if (c) c.remove();
+      img.style.display = "";
       if (current && current !== img) current.remove();
       current = img;
     });
     img.addEventListener("error", function(){
-      if (settled) return; settled = true;
+      if (settled) return; settled = true; clearTimeout(guard);
+      if (pending === img) pending = null;
       img.remove();
       if (state.current !== cam) return;
-      if (snapshot) startSnapshot(cam, snapshot);
-      else { state.playerError = true; renderPlayer(); }
+      if (!current && snapshot) startSnapshot(cam, snapshot, 1000);
+      else if (!current) { state.playerError = true; renderPlayer(); }
+      /* If a stream is already showing, keep it; the next 2.5s cycle
+         retries, and snapshot fallback starts only with nothing shown. */
     });
     var sep = cam.streamUrl.indexOf("?") === -1 ? "?" : "&";
     img.src = first ? cam.streamUrl : cam.streamUrl + sep + "_=" + Date.now();
@@ -489,21 +505,21 @@ function startFreewayStream(cam, snapshot){
     else {
       img.style.display = "none";
       if (current && current.parentNode) current.parentNode.appendChild(img);
-      img.addEventListener("load", function(){ img.style.display = ""; });
+      else if (!current) slot.parentNode && slot.parentNode.appendChild(img);
     }
   }
   connect(true);
   playerTimers.push(setInterval(function(){
     if (!document.hidden) connect(false);
-  }, 30000));
+  }, 2500));
   if (snapshot) {
     playerTimers.push(setTimeout(function(){
-      if (!current && state.current === cam && !state.playerError) startSnapshot(cam, snapshot);
+      if (!current && state.current === cam && !state.playerError) startSnapshot(cam, snapshot, 1000);
     }, 8000));
   }
 }
 
-function startSnapshot(cam, snapshot){
+function startSnapshot(cam, snapshot, intervalMs){
   clearPlayerTimers();
   var box = document.getElementById("player");
   var badges = box.querySelector(".badges");
@@ -549,7 +565,7 @@ function startSnapshot(cam, snapshot){
     img.src = url;
   }
   fetchFrame();
-  playerTimers.push(setInterval(fetchFrame, 4000));
+  playerTimers.push(setInterval(fetchFrame, intervalMs || 4000));
 }
 
 function renderNow(){
