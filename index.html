@@ -230,7 +230,8 @@ var CAMERAS = CURATED.map(function(c){
   return {
     id: r[5] || r[2], name: r[0], county: COUNTY_ORDER[r[1]], category: "traffic",
     sourceOrg: r[8] || "交通部 TDX",
-    streamType: r[2].indexOf(".m3u8") !== -1 ? "hls" : "mjpeg",
+    streamType: r[2].indexOf(".m3u8") !== -1 ? "hls"
+      : r[2].indexOf(".html") !== -1 ? "page" : "mjpeg",
     streamUrl: r[2], snapshotUrl: r[4], pageUrl: r[2],
     road: r[3], description: "", curated: false,
     lat: r[6], lon: r[7], approx: false
@@ -326,6 +327,9 @@ function renderPlayer(){
       "</div></div>";
   } else if (cam.streamType === "youtube") {
     html += youtubeHtml(cam);
+  } else if (cam.streamType === "page") {
+    html += '<iframe src="' + esc(cam.streamUrl) + '" title="' + esc(cam.name) +
+      ' 即時影像（官方播放器）" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
   } else if (cam.streamType === "hls") {
     html += '<video src="' + esc(cam.streamUrl) + '" autoplay muted playsinline controls></video>';
   } else {
