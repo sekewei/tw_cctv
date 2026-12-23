@@ -1,0 +1,884 @@
+[
+ {
+  "id": "yt-z_fY1pj1VBw",
+  "name": "象山看台北",
+  "county": "臺北市",
+  "place": "信義區・象山攝影平台",
+  "sourceOrg": "臺北市政府觀光傳播局",
+  "youtubeId": "z_fY1pj1VBw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-34h_Cy_n0Ok",
+  "name": "劍潭山微風平台",
+  "county": "臺北市",
+  "place": "士林區・劍潭山",
+  "sourceOrg": "臺北市政府觀光傳播局",
+  "youtubeId": "34h_Cy_n0Ok",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-xwAWSh35uuw",
+  "name": "淡水漁人碼頭",
+  "county": "新北市",
+  "place": "淡水區・漁人碼頭情人橋",
+  "sourceOrg": "新北市政府觀光旅遊局",
+  "youtubeId": "xwAWSh35uuw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-XSD5ptYisw8",
+  "name": "九份",
+  "county": "新北市",
+  "place": "瑞芳區・九份開成殿",
+  "sourceOrg": "新北市政府觀光旅遊局",
+  "youtubeId": "XSD5ptYisw8",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-UUVq4gSu8SE",
+  "name": "基隆海洋廣場",
+  "county": "基隆市",
+  "place": "仁愛區・基隆港海洋廣場",
+  "sourceOrg": "基隆市政府",
+  "youtubeId": "UUVq4gSu8SE",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-tD_a03trUvE",
+  "name": "永安漁港",
+  "county": "桃園市",
+  "place": "新屋區・永安漁港",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "tD_a03trUvE",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-L9y1pwGktQg",
+  "name": "獅頭山峨眉湖",
+  "county": "新竹縣",
+  "place": "峨眉鄉・峨眉湖",
+  "sourceOrg": "參山國家風景區管理處",
+  "youtubeId": "L9y1pwGktQg",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-fjhg3gAnMFg",
+  "name": "高美濕地",
+  "county": "臺中市",
+  "place": "清水區・高美濕地木棧道",
+  "sourceOrg": "臺中市政府觀光旅遊局",
+  "youtubeId": "fjhg3gAnMFg",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-lhXXhDyjFtI",
+  "name": "望高寮",
+  "county": "臺中市",
+  "place": "南屯區・大肚山望高寮",
+  "sourceOrg": "臺中市政府觀光旅遊局",
+  "youtubeId": "lhXXhDyjFtI",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-OVmdklwOdXw",
+  "name": "日月潭九蛙疊像",
+  "county": "南投縣",
+  "place": "魚池鄉・日月潭水蛙頭步道（影像服務 09:00–17:00，太陽能供電）",
+  "sourceOrg": "日月潭國家風景區管理處（YouTube 頻道「九蛙伊達邵」）",
+  "youtubeId": "OVmdklwOdXw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-8cq-t5yKjvs",
+  "name": "阿里山林業鐵路",
+  "county": "嘉義縣",
+  "place": "阿里山鄉・阿里山國家森林遊樂區",
+  "sourceOrg": "林業及自然保育署",
+  "youtubeId": "8cq-t5yKjvs",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-V89we9N3ZuU",
+  "name": "安平觀夕平台",
+  "county": "臺南市",
+  "place": "安平區・觀夕平台",
+  "sourceOrg": "國家海洋研究院",
+  "youtubeId": "V89we9N3ZuU",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-yQpz1IeRVgw",
+  "name": "墾丁後壁湖遊艇港",
+  "county": "屏東縣",
+  "place": "恆春鎮・後壁湖",
+  "sourceOrg": "墾丁國家公園管理處",
+  "youtubeId": "yQpz1IeRVgw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-7WOJMh_eSfY",
+  "name": "墾丁船帆石沙灘",
+  "county": "屏東縣",
+  "place": "恆春鎮・船帆石沙灘",
+  "sourceOrg": "墾丁國家公園管理處",
+  "youtubeId": "7WOJMh_eSfY",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-enD2lFVDNiU",
+  "name": "太平山蹦蹦車站",
+  "county": "宜蘭縣",
+  "place": "大同鄉・太平山國家森林遊樂區",
+  "sourceOrg": "林業及自然保育署",
+  "youtubeId": "enD2lFVDNiU",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-YcazXhwRf4g",
+  "name": "太平山景觀平台",
+  "county": "宜蘭縣",
+  "place": "大同鄉・太平山國家森林遊樂區",
+  "sourceOrg": "林業及自然保育署",
+  "youtubeId": "YcazXhwRf4g",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-K3VZNxKt01o",
+  "name": "太魯閣遊客中心",
+  "county": "花蓮縣",
+  "place": "秀林鄉・太魯閣國家公園",
+  "sourceOrg": "太魯閣國家公園管理處",
+  "youtubeId": "K3VZNxKt01o",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-MN73B7YmbTk",
+  "name": "太魯閣布洛灣吊橋",
+  "county": "花蓮縣",
+  "place": "秀林鄉・布洛灣",
+  "sourceOrg": "太魯閣國家公園管理處",
+  "youtubeId": "MN73B7YmbTk",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-X_fchztvqI0",
+  "name": "三仙台",
+  "county": "臺東縣",
+  "place": "成功鎮・三仙台風景區",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "X_fchztvqI0",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-ZcO5dbciNU4",
+  "name": "北寮風景區",
+  "county": "澎湖縣",
+  "place": "湖西鄉・北寮奎壁山",
+  "sourceOrg": "澎湖國家風景區管理處",
+  "youtubeId": "ZcO5dbciNU4",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-tJSJMfxfivY",
+  "name": "澎湖觀音亭全景",
+  "county": "澎湖縣",
+  "place": "馬公市・觀音亭海灣",
+  "sourceOrg": "中央研究院人社中心 GIS 中心",
+  "youtubeId": "tJSJMfxfivY",
+  "category": "scenic"
+ },
+ {
+  "id": "yt--srNHTE-Nf0",
+  "name": "金門134高地",
+  "county": "金門縣",
+  "place": "金湖鎮・134高地",
+  "sourceOrg": "金門縣政府觀光處",
+  "youtubeId": "-srNHTE-Nf0",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-M4EJtf_iP8s",
+  "name": "麒麟山森林公園",
+  "county": "金門縣",
+  "place": "烈嶼鄉・麒麟山",
+  "sourceOrg": "金門縣政府觀光處",
+  "youtubeId": "M4EJtf_iP8s",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-d-uG7fiabCE",
+  "name": "東引中柱港",
+  "county": "連江縣",
+  "place": "東引鄉・中柱港碼頭",
+  "sourceOrg": "連江縣港務處",
+  "youtubeId": "d-uG7fiabCE",
+  "category": "traffic"
+ },
+ {
+  "id": "yt-pLg5ciR_EME",
+  "name": "東莒猛澳港",
+  "county": "連江縣",
+  "place": "莒光鄉・東莒猛澳港碼頭",
+  "sourceOrg": "連江縣港務處",
+  "youtubeId": "pLg5ciR_EME",
+  "category": "traffic"
+ },
+ {
+  "id": "yt-HwUzhqm259g",
+  "name": "南竿航空站候機室",
+  "county": "連江縣",
+  "place": "南竿鄉・南竿機場",
+  "sourceOrg": "馬祖航空站",
+  "youtubeId": "HwUzhqm259g",
+  "category": "traffic"
+ },
+ {
+  "id": "yt-2SiZ6VUKbZI",
+  "name": "和平島公園",
+  "county": "基隆市",
+  "place": "中正區・和平島公園",
+  "sourceOrg": "北海岸及觀音山國家風景區管理處",
+  "youtubeId": "2SiZ6VUKbZI",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-fP4ecxfsJos",
+  "name": "大佳河濱公園",
+  "county": "臺北市",
+  "place": "中山區・大佳河濱公園",
+  "sourceOrg": "臺北市政府觀光傳播局",
+  "youtubeId": "fP4ecxfsJos",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-uvwfYzwY8tg",
+  "name": "碧山巖",
+  "county": "臺北市",
+  "place": "內湖區・碧山巖開漳聖王廟",
+  "sourceOrg": "臺北市政府觀光傳播局",
+  "youtubeId": "uvwfYzwY8tg",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-Ndo_8RuefH4",
+  "name": "大稻埕碼頭",
+  "county": "臺北市",
+  "place": "大同區・大稻埕碼頭",
+  "sourceOrg": "臺北市政府觀光傳播局",
+  "youtubeId": "Ndo_8RuefH4",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-CJ8FA10bg3E",
+  "name": "中角灣",
+  "county": "新北市",
+  "place": "金山區・中角灣",
+  "sourceOrg": "北海岸及觀音山國家風景區管理處",
+  "youtubeId": "CJ8FA10bg3E",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-zyeJK8ha4JY",
+  "name": "龍洞灣觀景台",
+  "county": "新北市",
+  "place": "貢寮區・龍洞灣",
+  "sourceOrg": "東北角及宜蘭海岸國家風景區管理處",
+  "youtubeId": "zyeJK8ha4JY",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-xxMRjVwCQ3o",
+  "name": "烘爐地",
+  "county": "新北市",
+  "place": "中和區・烘爐地南山福德宮",
+  "sourceOrg": "新北市政府觀光旅遊局",
+  "youtubeId": "xxMRjVwCQ3o",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-Wefj3zbl-tI",
+  "name": "老梅綠石槽",
+  "county": "新北市",
+  "place": "石門區・老梅綠石槽",
+  "sourceOrg": "北海岸及觀音山國家風景區管理處",
+  "youtubeId": "Wefj3zbl-tI",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-gNWeZsaqD98",
+  "name": "觀音山硬漢嶺",
+  "county": "新北市",
+  "place": "五股區・觀音山硬漢嶺",
+  "sourceOrg": "北海岸及觀音山國家風景區管理處",
+  "youtubeId": "gNWeZsaqD98",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-ZjuY4qKaj40",
+  "name": "野柳地質公園",
+  "county": "新北市",
+  "place": "萬里區・野柳地質公園",
+  "sourceOrg": "北海岸及觀音山國家風景區管理處",
+  "youtubeId": "ZjuY4qKaj40",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-FbB8WDUXXqU",
+  "name": "白沙灣",
+  "county": "新北市",
+  "place": "石門區・白沙灣",
+  "sourceOrg": "北海岸及觀音山國家風景區管理處",
+  "youtubeId": "FbB8WDUXXqU",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-pGZ9b29W9eg",
+  "name": "永鎮濱海驛站",
+  "county": "宜蘭縣",
+  "place": "壯圍鄉・永鎮濱海驛站",
+  "sourceOrg": "東北角及宜蘭海岸國家風景區管理處",
+  "youtubeId": "pGZ9b29W9eg",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-hGFmq4yJfXM",
+  "name": "舊草嶺自行車隧道南口",
+  "county": "宜蘭縣",
+  "place": "頭城鎮・舊草嶺自行車隧道南口",
+  "sourceOrg": "東北角及宜蘭海岸國家風景區管理處",
+  "youtubeId": "hGFmq4yJfXM",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-YkIUZjVlhv4",
+  "name": "拉拉山遊客中心",
+  "county": "桃園市",
+  "place": "復興區・拉拉山",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "YkIUZjVlhv4",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-5YDXZ1aiR5Y",
+  "name": "三龜戲水觀景平台",
+  "county": "桃園市",
+  "place": "復興區・巴陵三龜戲水",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "5YDXZ1aiR5Y",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-neaiCec1kec",
+  "name": "小烏來天空步道",
+  "county": "桃園市",
+  "place": "復興區・小烏來天空步道",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "neaiCec1kec",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-XUWjAsajKXg",
+  "name": "大溪老街",
+  "county": "桃園市",
+  "place": "大溪區・大溪老街",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "XUWjAsajKXg",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-GUCaVR88ZFU",
+  "name": "石門水庫",
+  "county": "桃園市",
+  "place": "大溪區・石門水庫",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "GUCaVR88ZFU",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-pSQ0e-ZTZ5g",
+  "name": "慈湖水岸廣場",
+  "county": "桃園市",
+  "place": "大溪區・慈湖",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "pSQ0e-ZTZ5g",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-tu_gsIkNt-w",
+  "name": "虎頭山環保公園",
+  "county": "桃園市",
+  "place": "桃園區・虎頭山環保公園",
+  "sourceOrg": "桃園市政府觀光旅遊局",
+  "youtubeId": "tu_gsIkNt-w",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-iVeGn1b_pZ4",
+  "name": "青草湖",
+  "county": "新竹市",
+  "place": "東區・青草湖",
+  "sourceOrg": "新竹市政府",
+  "youtubeId": "iVeGn1b_pZ4",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-vtzG8rysMIc",
+  "name": "通霄落日大道觀景台",
+  "county": "苗栗縣",
+  "place": "通霄鎮・落日大道觀景台",
+  "sourceOrg": "苗栗縣政府文化觀光局",
+  "youtubeId": "vtzG8rysMIc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-jIN45IVws3E",
+  "name": "大安港媽祖文化園區",
+  "county": "臺中市",
+  "place": "大安區・大安港媽祖文化園區",
+  "sourceOrg": "臺中市政府觀光旅遊局",
+  "youtubeId": "jIN45IVws3E",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-ZayKvJKDPWc",
+  "name": "德基水庫",
+  "county": "臺中市",
+  "place": "和平區・德基水庫",
+  "sourceOrg": "參山國家風景區管理處",
+  "youtubeId": "ZayKvJKDPWc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-uobXpr7713c",
+  "name": "梨山櫻緣丘",
+  "county": "臺中市",
+  "place": "和平區・梨山櫻緣丘",
+  "sourceOrg": "參山國家風景區管理處",
+  "youtubeId": "uobXpr7713c",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-sYq0NMfJnoE",
+  "name": "梨山攬勝樓",
+  "county": "臺中市",
+  "place": "和平區・梨山攬勝樓",
+  "sourceOrg": "參山國家風景區管理處",
+  "youtubeId": "sYq0NMfJnoE",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-bsmxwRLdB3k",
+  "name": "王功漁港",
+  "county": "彰化縣",
+  "place": "芳苑鄉・王功漁港",
+  "sourceOrg": "彰化縣政府",
+  "youtubeId": "bsmxwRLdB3k",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-jtE_ggQXVP8",
+  "name": "八卦山大佛",
+  "county": "彰化縣",
+  "place": "彰化市・八卦山大佛",
+  "sourceOrg": "彰化縣政府",
+  "youtubeId": "jtE_ggQXVP8",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-xwBG32yOwtQ",
+  "name": "白色海豚屋",
+  "county": "彰化縣",
+  "place": "伸港鄉・彰化縣自然生態教育中心（白色海豚屋）",
+  "sourceOrg": "彰化縣政府",
+  "youtubeId": "xwBG32yOwtQ",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-RaTbGYKMUtk",
+  "name": "彰化平原",
+  "county": "彰化縣",
+  "place": "彰化市・八卦山眺望彰化平原",
+  "sourceOrg": "參山國家風景區管理處",
+  "youtubeId": "RaTbGYKMUtk",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-vTDmOvNLm1w",
+  "name": "虎山巖金針花",
+  "county": "彰化縣",
+  "place": "花壇鄉・虎山巖",
+  "sourceOrg": "參山國家風景區管理處",
+  "youtubeId": "vTDmOvNLm1w",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-DDFzfXXl1as",
+  "name": "金龍山",
+  "county": "南投縣",
+  "place": "魚池鄉・金龍山",
+  "sourceOrg": "日月潭國家風景區管理處",
+  "youtubeId": "DDFzfXXl1as",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-cVxpg5d_D58",
+  "name": "慈恩塔",
+  "county": "南投縣",
+  "place": "魚池鄉・日月潭慈恩塔",
+  "sourceOrg": "日月潭國家風景區管理處",
+  "youtubeId": "cVxpg5d_D58",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-IS9KKN8i_Pg",
+  "name": "文武廟",
+  "county": "南投縣",
+  "place": "魚池鄉・日月潭文武廟",
+  "sourceOrg": "日月潭國家風景區管理處",
+  "youtubeId": "IS9KKN8i_Pg",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-Geo48day-7s",
+  "name": "北港朝天宮",
+  "county": "雲林縣",
+  "place": "北港鎮・北港朝天宮",
+  "sourceOrg": "雲林縣政府",
+  "youtubeId": "Geo48day-7s",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-EH4V8IwFIp4",
+  "name": "曾文水庫",
+  "county": "嘉義縣",
+  "place": "大埔鄉・曾文水庫",
+  "sourceOrg": "西拉雅國家風景區管理處",
+  "youtubeId": "EH4V8IwFIp4",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-KiCMukzpICU",
+  "name": "布袋濕地生態園區",
+  "county": "嘉義縣",
+  "place": "布袋鎮・布袋濕地生態園區",
+  "sourceOrg": "雲嘉南濱海國家風景區管理處",
+  "youtubeId": "KiCMukzpICU",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-B6eki-0-w0g",
+  "name": "奮起湖",
+  "county": "嘉義縣",
+  "place": "竹崎鄉・奮起湖",
+  "sourceOrg": "阿里山國家風景區管理處",
+  "youtubeId": "B6eki-0-w0g",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-hMYs60qtkK8",
+  "name": "牛埔仔大草原",
+  "county": "嘉義縣",
+  "place": "番路鄉・牛埔仔愛情大草原",
+  "sourceOrg": "阿里山國家風景區管理處",
+  "youtubeId": "hMYs60qtkK8",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-j2L_559nCjc",
+  "name": "二延平步道",
+  "county": "嘉義縣",
+  "place": "番路鄉・二延平步道",
+  "sourceOrg": "阿里山國家風景區管理處",
+  "youtubeId": "j2L_559nCjc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-dY2cRNr5Buw",
+  "name": "太平雲梯",
+  "county": "嘉義縣",
+  "place": "梅山鄉・太平雲梯",
+  "sourceOrg": "阿里山國家風景區管理處",
+  "youtubeId": "dY2cRNr5Buw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-xbojeDKjcaM",
+  "name": "二寮觀景平臺",
+  "county": "臺南市",
+  "place": "左鎮區・二寮觀日平臺",
+  "sourceOrg": "西拉雅國家風景區管理處",
+  "youtubeId": "xbojeDKjcaM",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-EDRKQ5ddlr0",
+  "name": "北門潟湖",
+  "county": "臺南市",
+  "place": "北門區・北門潟湖",
+  "sourceOrg": "雲嘉南濱海國家風景區管理處",
+  "youtubeId": "EDRKQ5ddlr0",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-zkX6X9p-6iA",
+  "name": "火山碧雲寺",
+  "county": "臺南市",
+  "place": "白河區・火山碧雲寺",
+  "sourceOrg": "西拉雅國家風景區管理處",
+  "youtubeId": "zkX6X9p-6iA",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-Hr6OdfOmboI",
+  "name": "井仔腳瓦盤鹽田",
+  "county": "臺南市",
+  "place": "北門區・井仔腳瓦盤鹽田",
+  "sourceOrg": "雲嘉南濱海國家風景區管理處",
+  "youtubeId": "Hr6OdfOmboI",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-TQTC-FrO8YM",
+  "name": "新威夕照",
+  "county": "高雄市",
+  "place": "六龜區・新威森林公園",
+  "sourceOrg": "茂林國家風景區管理處",
+  "youtubeId": "TQTC-FrO8YM",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-a-Cc_VpHqdY",
+  "name": "六龜彩虹山大佛",
+  "county": "高雄市",
+  "place": "六龜區・彩虹山大佛",
+  "sourceOrg": "茂林國家風景區管理處",
+  "youtubeId": "a-Cc_VpHqdY",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-ka7FV0sCvxQ",
+  "name": "旗津海水浴場",
+  "county": "高雄市",
+  "place": "旗津區・旗津海水浴場",
+  "sourceOrg": "高雄市政府觀光局",
+  "youtubeId": "ka7FV0sCvxQ",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-BnPoNatG-HE",
+  "name": "蓮池潭",
+  "county": "高雄市",
+  "place": "左營區・蓮池潭",
+  "sourceOrg": "高雄市政府觀光局",
+  "youtubeId": "BnPoNatG-HE",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-C03Itx8iSC0",
+  "name": "壽山情人觀景台",
+  "county": "高雄市",
+  "place": "鼓山區・壽山情人觀景台",
+  "sourceOrg": "高雄市政府觀光局",
+  "youtubeId": "C03Itx8iSC0",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-WU2FYedF2k0",
+  "name": "賽嘉飛行傘起飛場",
+  "county": "屏東縣",
+  "place": "三地門鄉・賽嘉無動力運動公園",
+  "sourceOrg": "茂林國家風景區管理處",
+  "youtubeId": "WU2FYedF2k0",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-iW2P7TM9SaY",
+  "name": "屏東平原眺景",
+  "county": "屏東縣",
+  "place": "三地門鄉・眺望屏東平原",
+  "sourceOrg": "茂林國家風景區管理處",
+  "youtubeId": "iW2P7TM9SaY",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-mXnigLvIL0Q",
+  "name": "石梯坪",
+  "county": "花蓮縣",
+  "place": "豐濱鄉・石梯坪",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "mXnigLvIL0Q",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-JkoXcXI04Qk",
+  "name": "大石鼻山",
+  "county": "花蓮縣",
+  "place": "豐濱鄉・大石鼻山",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "JkoXcXI04Qk",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-JnD8Rk3o0BM",
+  "name": "長虹橋",
+  "county": "花蓮縣",
+  "place": "豐濱鄉・長虹橋",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "JnD8Rk3o0BM",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-5GTFLN9gZrc",
+  "name": "赤科山",
+  "county": "花蓮縣",
+  "place": "玉里鎮・赤科山",
+  "sourceOrg": "花東縱谷國家風景區管理處",
+  "youtubeId": "5GTFLN9gZrc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-DliL9uMtPrI",
+  "name": "六十石山",
+  "county": "花蓮縣",
+  "place": "富里鄉・六十石山",
+  "sourceOrg": "花東縱谷國家風景區管理處",
+  "youtubeId": "DliL9uMtPrI",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-aaKOV4qkDHw",
+  "name": "鯉魚潭",
+  "county": "花蓮縣",
+  "place": "壽豐鄉・鯉魚潭",
+  "sourceOrg": "花東縱谷國家風景區管理處",
+  "youtubeId": "aaKOV4qkDHw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-fv1yFousBvc",
+  "name": "綠島帆船鼻",
+  "county": "臺東縣",
+  "place": "綠島鄉・帆船鼻大草原",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "fv1yFousBvc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-ZdqHgQwvZOw",
+  "name": "金樽遊憩區",
+  "county": "臺東縣",
+  "place": "東河鄉・金樽遊憩區",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "ZdqHgQwvZOw",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-AKl3F6cAY2Q",
+  "name": "加路蘭遊憩區",
+  "county": "臺東縣",
+  "place": "臺東市・加路蘭遊憩區",
+  "sourceOrg": "東部海岸國家風景區管理處",
+  "youtubeId": "AKl3F6cAY2Q",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-rvc1klNIgQc",
+  "name": "鹿野高台",
+  "county": "臺東縣",
+  "place": "鹿野鄉・鹿野高台",
+  "sourceOrg": "花東縱谷國家風景區管理處",
+  "youtubeId": "rvc1klNIgQc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-TY4qQElcUrA",
+  "name": "華源曙光觀景台",
+  "county": "臺東縣",
+  "place": "太麻里鄉・華源曙光觀景台",
+  "sourceOrg": "臺東縣政府",
+  "youtubeId": "TY4qQElcUrA",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-VqS_Y8ZCj6M",
+  "name": "杉原灣",
+  "county": "臺東縣",
+  "place": "卑南鄉・杉原灣",
+  "sourceOrg": "臺東縣政府",
+  "youtubeId": "VqS_Y8ZCj6M",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-6kUEK3LVrro",
+  "name": "池上天堂路",
+  "county": "臺東縣",
+  "place": "池上鄉・天堂路",
+  "sourceOrg": "臺東縣政府",
+  "youtubeId": "6kUEK3LVrro",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-UCG1aXVO8H8",
+  "name": "多良車站",
+  "county": "臺東縣",
+  "place": "太麻里鄉・多良車站",
+  "sourceOrg": "臺東縣政府",
+  "youtubeId": "UCG1aXVO8H8",
+  "category": "scenic"
+ },
+ {
+  "id": "yt--bv8pG-vk1Y",
+  "name": "菓葉觀日樓",
+  "county": "澎湖縣",
+  "place": "湖西鄉・菓葉觀日樓",
+  "sourceOrg": "澎湖國家風景區管理處",
+  "youtubeId": "-bv8pG-vk1Y",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-nrUk484kIxc",
+  "name": "隘門沙灘",
+  "county": "澎湖縣",
+  "place": "湖西鄉・隘門沙灘",
+  "sourceOrg": "澎湖國家風景區管理處",
+  "youtubeId": "nrUk484kIxc",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-T9QS6Y4i-9k",
+  "name": "內垵遊憩區",
+  "county": "澎湖縣",
+  "place": "西嶼鄉・內垵遊憩區",
+  "sourceOrg": "澎湖國家風景區管理處",
+  "youtubeId": "T9QS6Y4i-9k",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-YNCc2Xb3Ahk",
+  "name": "北寮摩西分海",
+  "county": "澎湖縣",
+  "place": "湖西鄉・奎壁山摩西分海",
+  "sourceOrg": "澎湖國家風景區管理處",
+  "youtubeId": "YNCc2Xb3Ahk",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-uh_yNAE01w8",
+  "name": "建功嶼",
+  "county": "金門縣",
+  "place": "金城鎮・建功嶼",
+  "sourceOrg": "金門縣政府觀光處",
+  "youtubeId": "uh_yNAE01w8",
+  "category": "scenic"
+ },
+ {
+  "id": "yt-0JpPVzxCxJM",
+  "name": "南竿鐵堡",
+  "county": "連江縣",
+  "place": "南竿鄉・鐵堡",
+  "sourceOrg": "馬祖國家風景區管理處",
+  "youtubeId": "0JpPVzxCxJM",
+  "category": "scenic"
+ }
+]
