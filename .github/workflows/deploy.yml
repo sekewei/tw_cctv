@@ -25,11 +25,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Update camera list (scheduled or manual runs only)
-        if: github.event_name != 'push'
+      - name: Update camera list
+        if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'Update camera list')
+        env:
+          TDX_CLIENT_ID: ${{ secrets.TDX_CLIENT_ID }}
+          TDX_CLIENT_SECRET: ${{ secrets.TDX_CLIENT_SECRET }}
         run: node scripts/update-cameras.mjs
       - name: Commit updated list back to main
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'Update camera list')
         run: |
           if git diff --quiet -- index.html; then
             echo "清單沒有變化，不用 commit"
