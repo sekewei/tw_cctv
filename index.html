@@ -303,6 +303,14 @@ function isAppleWebKit(){
 function snapshotBase(cam){
   if (cam.snapshotUrl) return cam.snapshotUrl;
   if (cam.streamUrl.indexOf(".thb.gov.tw") !== -1) return cam.streamUrl + "/snapshot";
+  /* Freeway Bureau MJPEG endpoints have single-JPEG twins on the same host:
+     /abs2mjpg/bmjpg -> /abs2mjpg/jpg and
+     /live-view/mjpg/video.cgi -> /live-view/jpg/image.cgi */
+  if (cam.streamUrl.indexOf(".freeway.gov.tw") !== -1) {
+    return cam.streamUrl
+      .replace("/abs2mjpg/bmjpg", "/abs2mjpg/jpg")
+      .replace("/live-view/mjpg/video.cgi", "/live-view/jpg/image.cgi");
+  }
   return null;
 }
 
@@ -348,6 +356,17 @@ function renderPlayer(){
   if (cam.streamType === "youtube") {
     var tryBtn = document.getElementById("tryEmbedBtn");
     if (tryBtn) tryBtn.addEventListener("click", function(){ state.tryEmbed = true; renderPlayer(); });
+  } else if (cam.streamType === "page") {
+    /* Official player page (Taipei): leave the iframe alone. It must not
+       fall through to startMjpeg, which would load the page as an image,
+       error, and replace the player. The Taipei HLS player stalls to
+       black after a while, so reload the iframe every 60s to recover. */
+    var frame = box.querySelector("iframe");
+    if (frame) {
+      playerTimers.push(setInterval(function(){
+        if (state.current === cam && !document.hidden) frame.src = cam.streamUrl;
+      }, 60000));
+    }
   } else if (cam.streamType === "hls") {
     var video = box.querySelector("video");
     if (video) {
@@ -408,7 +427,12 @@ function youtubeHtml(cam){
    directly, with snapshot polling as fallback. */
 function startMjpeg(cam){
   var snapshot = snapshotBase(cam);
-  if (snapshot && isAppleWebKit()) { startSnapshot(cam, snapshot); return; }
+  /* Freeway MJPEG in an <img> shows briefly then goes black in Chrome
+     (the multipart stream stalls with no error event), so freeway cameras
+     always use snapshot polling. THB cameras keep the live stream except
+     on Apple WebKit. */
+  var isFreeway = cam.streamUrl.indexOf(".freeway.gov.tw") !== -1;
+  if (snapshot && (isAppleWebKit() || isFreeway)) { startSnapshot(cam, snapshot); return; }
   var slot = document.getElementById("mjpegSlot");
   var img = document.createElement("img");
   img.className = "frame";
