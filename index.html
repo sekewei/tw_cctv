@@ -427,12 +427,15 @@ function youtubeHtml(cam){
    directly, with snapshot polling as fallback. */
 function startMjpeg(cam){
   var snapshot = snapshotBase(cam);
-  /* Freeway MJPEG in an <img> shows briefly then goes black in Chrome
-     (the multipart stream stalls with no error event), so freeway cameras
-     always use snapshot polling. THB cameras keep the live stream except
-     on Apple WebKit. */
+  /* Freeway MJPEG plays continuously, but the Freeway Bureau server stalls
+     or drops the multipart connection after a while with no error event,
+     leaving a black frame. Reconnect every 30s by reloading the stream
+     image (new element, swapped in on first frame so there is no black
+     flash); if a reconnect errors, fall back to 4s snapshot polling.
+     Apple WebKit keeps snapshot polling, where MJPEG freezes outright. */
   var isFreeway = cam.streamUrl.indexOf(".freeway.gov.tw") !== -1;
-  if (snapshot && (isAppleWebKit() || isFreeway)) { startSnapshot(cam, snapshot); return; }
+  if (snapshot && isAppleWebKit()) { startSnapshot(cam, snapshot); return; }
+  if (isFreeway) { startFreewayStream(cam, snapshot); return; }
   var slot = document.getElementById("mjpegSlot");
   var img = document.createElement("img");
   img.className = "frame";
@@ -453,6 +456,50 @@ function startMjpeg(cam){
     playerTimers.push(setTimeout(function(){
       if (!loaded && state.current === cam && !state.playerError) startSnapshot(cam, snapshot);
     }, 6000));
+  }
+}
+
+function startFreewayStream(cam, snapshot){
+  var slot = document.getElementById("mjpegSlot");
+  var current = null;
+  function connect(first){
+    if (state.current !== cam || state.playerError) return;
+    var img = document.createElement("img");
+    img.className = "frame";
+    img.alt = cam.name + " 即時影像";
+    var settled = false;
+    img.addEventListener("load", function(){
+      if (settled) return; settled = true;
+      if (state.current !== cam) { img.remove(); return; }
+      var c = document.getElementById("connecting");
+      if (c) c.remove();
+      if (current && current !== img) current.remove();
+      current = img;
+    });
+    img.addEventListener("error", function(){
+      if (settled) return; settled = true;
+      img.remove();
+      if (state.current !== cam) return;
+      if (snapshot) startSnapshot(cam, snapshot);
+      else { state.playerError = true; renderPlayer(); }
+    });
+    var sep = cam.streamUrl.indexOf("?") === -1 ? "?" : "&";
+    img.src = first ? cam.streamUrl : cam.streamUrl + sep + "_=" + Date.now();
+    if (first) slot.replaceWith(img);
+    else {
+      img.style.display = "none";
+      if (current && current.parentNode) current.parentNode.appendChild(img);
+      img.addEventListener("load", function(){ img.style.display = ""; });
+    }
+  }
+  connect(true);
+  playerTimers.push(setInterval(function(){
+    if (!document.hidden) connect(false);
+  }, 30000));
+  if (snapshot) {
+    playerTimers.push(setTimeout(function(){
+      if (!current && state.current === cam && !state.playerError) startSnapshot(cam, snapshot);
+    }, 8000));
   }
 }
 
